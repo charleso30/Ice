@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <meta name="description" content="A website built and deployed with Vercel." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#">◆ My Site</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Welcome</p>
+      <h1>Hi, I'm building something great.</h1>
+      <p class="lead">
+        This is your new website, live on the internet. Edit this text,
+        push to GitHub, and Vercel redeploys it automatically.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="#work">See my work</a>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>About</h2>
+      <p>
+        Tell people who you are here. This site is plain HTML and CSS —
+        no build step, no dependencies — so it loads instantly and is
+        easy to change.
+      </p>
+    </section>
+
+    <section id="work" class="panel">
+      <h2>Work</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A short description of something you've made.</p>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Another thing worth showing off.</p>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>Swap these out for your real projects.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <p>Reach me at <a href="mailto:charlesobadiad@gmail.com">charlesobadiad@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> · Deployed on Vercel</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
